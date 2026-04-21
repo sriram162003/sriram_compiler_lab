@@ -1,7 +1,6 @@
 # 🛠️ Compiler Design Lab — Sriram M
 
 **Student:** Sriram M  
-**Subject:** Compiler Design Lab  
 **Languages Used:** C, Python (Flex/Bison for Experiment 1)
 
 ---
